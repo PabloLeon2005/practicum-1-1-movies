@@ -1,4 +1,4 @@
-# Prácticum 1.1 – Dataset de películas
+# Prácticum 1.1 – Dataset de películas MOVIES
 
 Proyecto integrador de Fundamentos de Base de Datos y Programación Funcional y Reactiva (UTPL).
 
