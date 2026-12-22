@@ -1,0 +1,11 @@
+# Dataset completo (GitHub rechaza archivos de más de 100 MB)
+*.csv
+!muestra_*.csv
+# Scala / IDE
+target/
+project/target/
+project/project/
+.bsp/
+.idea/
+.metals/
+.vscode/
